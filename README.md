@@ -16,3 +16,8 @@ Simple Interest = (Principal × Rate × Time) / 100
 Sumit
 # github-final-project
 Simple Interest Calculator
+## Author
+Sumit
+
+## License
+Apache License 2.0
